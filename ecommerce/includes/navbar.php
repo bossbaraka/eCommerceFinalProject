@@ -40,7 +40,6 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
             </div>
         </a>
         
-        <!-- روابط التنقل -->
         <ul class="navbar-nav" id="navMenu" role="list">
             <li>
                 <a href="<?= $baseUrl ?>/index.php" 

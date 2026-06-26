@@ -27,12 +27,7 @@ $baseUrl = defined('BASE_URL') ? BASE_URL : '';
                         متجرك الإلكتروني المتكامل للحصول على أحدث المنتجات 
                         بأفضل الأسعار وتوصيل سريع وموثوق لباب منزلك.
                     </p>
-                    <div class="footer-social">
-                        <a href="#" class="social-link" aria-label="فيسبوك">📘</a>
-                        <a href="#" class="social-link" aria-label="انستغرام">📸</a>
-                        <a href="#" class="social-link" aria-label="تويتر">🐦</a>
-                        <a href="#" class="social-link" aria-label="واتساب">💬</a>
-                    </div>
+                   
                 </div>
                 
                 <!-- روابط سريعة -->
@@ -68,7 +63,7 @@ $baseUrl = defined('BASE_URL') ? BASE_URL : '';
                             📞 +970 593498909
                         </li>
                         <li class="footer-link" style="cursor:default">
-                            ✉️ support@vorixa.com
+                            ✉️ customerSupport@gmail.com
                         </li>
                         <li class="footer-link" style="cursor:default">
                             🕐 السبت - الخميس: 9ص - 9م
@@ -76,16 +71,9 @@ $baseUrl = defined('BASE_URL') ? BASE_URL : '';
                     </ul>
                 </div>
             </div>
-            
-            <!-- الجزء السفلي -->
-            <div class="footer-bottom">
-                <span>© <?= date('Y') ?> Vorixa Store — جميع الحقوق محفوظة</span>
-                <span>صُنع بـ ❤️ في فلسطين</span>
-            </div>
+    
         </div>
     </footer>
-
-    <!-- JavaScript الرئيسي -->
     <script src="<?= $baseUrl ?>/assets/js/main.js"></script>
 </body>
 </html>
